@@ -1,0 +1,60 @@
+:root {
+    /* -- Colors -- */
+    --color-primary: #28a745; /* A more balanced and accessible green */
+    --color-primary-light: #43d39e; /* Lighter shade for hover and highlights */
+    --color-primary-dark: #1c7c32; /* Darker shade for text and shadows */
+    --color-accent: #ffcd38; /* Warmer accent for buttons and highlights */
+    --color-accent-dark: #d6970e; /* Darker accent for contrast elements */
+    
+    --color-bg: #f8fbfb; /* Light background for a fresh, clean look */
+    --color-bg-alt: #eef3f3; /* Slight variation for sections */
+    --color-text: #333333; /* Dark grey for body text ensuring readability */
+    --color-text-muted: #555555; /* For less emphasis on non-essential information */
+    --color-border: #d1d5db; /* Soft grey for borders providing subtle contrast */
+
+    /* -- Typography -- */
+    --font-heading: 'Playfair Display', 'Inter', sans-serif; /* Updated with a decorative serif for headings */
+    --font-body: 'Inter', -apple-system, system-ui, sans-serif; /* Consistent clean body font */
+
+    /* -- Layout -- */
+    --max-width: 1200px;
+
+    /* -- Shadows for Depth -- */
+    --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.05); /* Subtle shadow for subtle depth */
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1); /* Medium shadow for modals and focus states */
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15); /* Larger shadow for larger elements */
+
+  /* ── Standard Tokens (auto-injected) ── */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --radius-default: 4px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+
+/* ── Base typography (auto-injected) ── */
+body { font-family: var(--font-body, 'Inter', -apple-system, system-ui, sans-serif); }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading, var(--font-body, 'Inter', -apple-system, system-ui, sans-serif)); }

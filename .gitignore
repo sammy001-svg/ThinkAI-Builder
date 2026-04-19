@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+_studio/data/*.db
+_studio/data/*.db-shm
+_studio/data/*.db-wal
+tmp/
+.DS_Store
+.env
+assets/css/tailwind.css
+# Log files
+*.log
+_studio/logs/
